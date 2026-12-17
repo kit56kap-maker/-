@@ -2,7 +2,7 @@
 
 #-Эфирные--------------------------------------------Эфирные-----------------------------------#
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg" group-title="ИНФО", ОБНОВЛЕНИЕ: 07.12.2026г🔅🔅🔅
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg" group-title="ИНФО", ОБНОВЛЕНИЕ: 18.12.2026г🔅🔅🔅
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 #EXTINF:-1 group-title="ИНФО" tvg-logo="https://i.postimg.cc/nrj0J6Dj/1.png" ,t.me/tviptviptv инфо группа
 https://github.com/kit56kap-maker/-/blob/main/mega-creator%20(1).png
@@ -1512,12 +1512,19 @@ http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 
 #EXTINF:-1 tvg-rec="3" group-title="Кино",VF Сериалы Турции
 http://4b74cc2e.megogo.xyz/iptv/83HUZRHVU7LZA2/9123/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Сериалы Турции
+#EXTGRP:кино
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/9123/index.m3u8
 #EXTINF:-1 tvg-rec="0" group-title="Кино",VF Вестерн
 http://4b74cc2e.megogo.xyz/iptv/83HUZRHVU7LZA2/31553/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Вестерн
+#EXTGRP:кино
+http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/31553/index.m3u8
 #EXTINF:-1 tvg-rec="0" group-title="Кино",VF Король и Шут
 http://4b74cc2e.megogo.xyz/iptv/83HUZRHVU7LZA2/31555/index.m3u8
 #EXTINF:-1 tvg-rec="0" group-title="Кино",TV 1000 World Kino
 http://4b74cc2e.megogo.xyz/iptv/83HUZRHVU7LZA2/31447/index.m3u8
+
 #EXTINF:-1 tvg-rec="0" group-title="Кино",TV 1000 World Kino HD
 http://4b74cc2e.megogo.xyz/iptv/83HUZRHVU7LZA2/31448/index.m3u8
 #EXTINF:-1 tvg-rec="0" group-title="Кино",TV 1000 World Kino HD orig
